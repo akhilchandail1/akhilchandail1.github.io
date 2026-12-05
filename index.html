@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akhil Chandail, full-stack AI engineer</title>
+<meta name="description" content="Akhil Chandail builds AI-powered products, detection APIs, digital twins and web apps. Software engineer at Bentley Systems.">
+<meta property="og:title" content="Akhil Chandail, full-stack AI engineer">
+<meta property="og:description" content="Detection APIs, 3D digital twins, and India drawn as a strategy game.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://akhilchandail1.github.io/">
+<meta property="og:image" content="https://akhilchandail1.github.io/assets/india-civ.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght,SHRP@200..500,0..100&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav__in">
+    <a class="mark" href="#top" aria-label="Akhil Chandail, back to top">Akhil Chandail</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <a class="nav__gh" href="https://github.com/akhilchandail1">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="cloud" id="cloud">
+    <canvas id="points" role="img" aria-label="Point cloud map of India built from the data behind my India strategy game"></canvas>
+    <p class="callout" data-cell="1062" hidden><span>Jammu, home</span></p>
+    <p class="callout" data-cell="4418" hidden><span>Pune</span></p>
+  </div>
+  <div class="container hero__in">
+    <div class="hero__text">
+      <h1>I turn manual work into software.</h1>
+      <p class="lead">Akhil Chandail, full-stack AI engineer at Bentley Systems.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:akhilchandail9@gmail.com">Email me</a>
+        <a class="btn btn--line" href="#work">See the work</a>
+      </div>
+    </div>
+    <div class="controls" id="controls" hidden>
+      <fieldset class="seg">
+        <legend class="visually-hidden">Map height shows</legend>
+        <input type="radio" name="layer" id="l-terrain" value="terrain" checked><label for="l-terrain">Terrain</label>
+        <input type="radio" name="layer" id="l-pop" value="pop"><label for="l-pop">Population</label>
+      </fieldset>
+      <button class="pause" type="button" id="pause" aria-pressed="false">Pause</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="craft">
+  <div class="container split">
+    <div class="split__head" data-reveal>
+      <h2>What I ship at work</h2>
+      <p class="lead">Five-plus years across SaaS, healthcare and infrastructure.</p>
+    </div>
+    <dl class="rows">
+      <div data-reveal><dt>AI detection APIs</dt><dd>REST APIs that detect and classify tower components, cutting manual steps.</dd></div>
+      <div data-reveal><dt>3D digital twins</dt><dd>A CesiumJS platform to view, annotate and refine AI-generated tower models.</dd></div>
+      <div data-reveal><dt>Cloud migration</dt><dd>Led a VM app onto Azure App Services and Azure SQL, with zero-downtime deployments.</dd></div>
+      <div data-reveal><dt>Product interfaces</dt><dd>UI for 25+ clinical features in Vue, with reusable components.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="container">
+    <div class="head" data-reveal>
+      <h2>India, drawn as a strategy game</h2>
+      <p class="lead">Public census, economy and terrain data on one hex map.</p>
+    </div>
+    <a class="shot ticks" href="https://akhilchandail1.github.io/india-civ/" aria-label="Open the India strategy game">
+      <img src="assets/india-civ.jpg" width="2160" height="1350" loading="lazy" alt="Hex map of India with city banners, resource icons and a minimap">
+    </a>
+    <dl class="figs">
+      <div><dt class="num">640</dt><dd>districts from the 2011 Census</dd></div>
+      <div><dt class="num">2,080</dt><dd>land hexes, projected by a Python pipeline</dd></div>
+      <div><dt class="num">0</dt><dd>frameworks, backends or API keys in the browser</dd></div>
+    </dl>
+    <div class="case">
+      <p>Plain ES modules draw everything on canvas. Inspired by Andrej Karpathy’s <a href="https://karpathy.ai/usaciv/">usaciv</a>, rebuilt with my own code and art.</p>
+      <div class="actions">
+        <a class="btn btn--line" href="https://akhilchandail1.github.io/india-civ/">Play the map</a>
+        <a class="btn btn--line" href="https://github.com/akhilchandail1/india-civ">Read the code</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec band" id="budget">
+  <div class="container split split--wide">
+    <div class="split__head" data-reveal>
+      <h2>BudgetSaathi keeps money in one place</h2>
+      <p class="lead">A rupee-first personal finance app, built end to end.</p>
+      <p class="stack">Next.js 16, React 19, TypeScript, PostgreSQL, Drizzle, Auth.js, Zod.</p>
+      <div class="actions">
+        <a class="btn btn--line" href="https://github.com/akhilchandail1/budgetSaathi">Read the code</a>
+        <a class="textlink" href="https://budget-saathi.vercel.app/">Open the app</a>
+      </div>
+    </div>
+    <dl class="rows ticks panel">
+      <div><dt>Plan</dt><dd>Monthly budgets, planned against actual.</dd></div>
+      <div><dt>Import</dt><dd>Bank CSVs, reconciled so nothing logs twice.</dd></div>
+      <div><dt>Track</dt><dd>Net worth, loans, SIPs, dues and goals.</dd></div>
+      <div><dt>Export</dt><dd>Monthly dashboard as a PDF.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="more">
+  <div class="container">
+    <div class="head" data-reveal><h2>More things I built</h2></div>
+    <ul class="index">
+      <li><a href="https://github.com/akhilchandail1/llm_hacking_playbook"><h3>LLM Hacking Playbook</h3><p>Labs and readings for attacking and defending LLM apps.</p><time>2026</time></a></li>
+      <li><a href="https://neetpgvault.netlify.app/"><h3>NEET cheatsheets</h3><p>Revision library with a question-paper tracker.</p><time>2026</time></a></li>
+      <li><a href="https://taskify-track-your-tasks.vercel.app"><h3>Taskify</h3><p>Drag-and-drop tasks on MERN with Google sign-in.</p><time>2024</time></a></li>
+      <li><a href="https://dynamic-flip-screen.netlify.app/"><h3>FrameFlex</h3><p>Live video cropping across aspect ratios, in React.</p><time>2024</time></a></li>
+      <li><a href="https://devtrackr.netlify.app/"><h3>DevTrackr</h3><p>Developer activity dashboard in TypeScript.</p><time>2024</time></a></li>
+    </ul>
+    <details class="archive">
+      <summary>Show earlier projects and client sites</summary>
+      <ul class="index">
+        <li><a href="https://musicspacee.netlify.app/"><h3>Musicspace</h3><p>Spotify-like player in React and Tailwind.</p><time>2024</time></a></li>
+        <li><a href="https://formforge.netlify.app/"><h3>FormForge</h3><p>Form builder that hands you the code, in Vue.</p><time>2022</time></a></li>
+        <li><a href="https://github.com/akhil091/VueBlog"><h3>VueBlog</h3><p>Blog on Vue 3, TypeScript and Firebase.</p><time>2022</time></a></li>
+        <li><a href="https://github.com/akhil091/instituteConnect"><h3>InstituteConnect</h3><p>Document and event portal in Django and MySQL.</p><time>2022</time></a></li>
+        <li><a href="https://polustechnologies.com/"><h3>Polus Technologies</h3><p>Client website.</p><time>2021</time></a></li>
+        <li><a href="https://github.com/akhil091/Medcare-Diagnostics-and-pharmacy-booking-website"><h3>Medcare</h3><p>Pharmacy and diagnostics booking for a client.</p><time>2021</time></a></li>
+        <li><a href="https://themodelingplanet.netlify.app/"><h3>The Modeling Planet</h3><p>Client website.</p><time>Freelance</time></a></li>
+        <li><a href="https://www.youtube.com/watch?v=Nmaqvk_t7TQ"><h3>Ricerca</h3><p>Android tweet sentiment app for IBM HackChallenge.</p><time>2018</time></a></li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section class="sec" id="experience">
+  <div class="container">
+    <div class="head" data-reveal><h2>Where I have worked</h2></div>
+    <table class="jobs">
+      <thead><tr><th scope="col">Company</th><th scope="col">Role and work</th><th scope="col">When</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Bentley Systems</th><td>Software Engineer I. AI detection, Azure, digital twins.</td><td class="num">Jan 2025 to now</td></tr>
+        <tr><th scope="row">Cavista</th><td>Intern, associate, then Software Engineer I, on Axxess Home Health. Mentored new engineers.</td><td class="num">Mar 2022 to Dec 2024</td></tr>
+        <tr><th scope="row">Freelance</th><td>Client websites from idea to live.</td><td class="num">Dec 2020 to Feb 2022</td></tr>
+        <tr><th scope="row">leadingindia.ai</th><td>Deep learning research intern at Bennett University. Two papers.</td><td class="num">Jun to Jul 2019</td></tr>
+      </tbody>
+    </table>
+    <figure class="quote" data-reveal>
+      <blockquote><p>“He not only mentored me in learning frontend frameworks”</p></blockquote>
+      <figcaption>Naina Neema, teammate, in a <a href="https://www.linkedin.com/in/akhilchandail/details/recommendations/">LinkedIn recommendation</a>, March 2024</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec band" id="toolkit">
+  <div class="container split">
+    <div class="split__head" data-reveal>
+      <h2>Tools I reach for</h2>
+      <p class="lead">Now exploring agents, RAG, voice agents and MCP.</p>
+    </div>
+    <dl class="rows rows--tight">
+      <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, C#, SQL</dd></div>
+      <div><dt>Front end</dt><dd>React, Next.js, Vue, Redux, Tailwind, CesiumJS</dd></div>
+      <div><dt>Back end</dt><dd>Node.js, Express, Django, .NET</dd></div>
+      <div><dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, MSSQL</dd></div>
+      <div><dt>Cloud</dt><dd>Azure, Docker, Kubernetes, Firebase</dd></div>
+      <div><dt>Study</dt><dd>BE Computer Science, MIET Jammu, 2016 to 2020</dd></div>
+      <div><dt>Awards</dt><dd>Smart India Hackathon 2018 finalist</dd></div>
+      <div><dt>Certificates</dt><dd>Pro5.ai Full Stack Engineer, freeCodeCamp, IIT Bombay Spoken Tutorial</dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" id="contact">
+  <div class="container">
+    <div class="foot__top">
+      <div>
+        <h2 class="foot__head">Hiring someone who ships?</h2>
+        <div class="actions">
+          <a class="btn btn--line" href="mailto:akhilchandail9@gmail.com">akhilchandail9@gmail.com</a>
+          <a class="textlink" href="https://calendly.com/akhilchandail">Book a call</a>
+        </div>
+      </div>
+      <img class="face" src="https://avatars.githubusercontent.com/u/31368316?v=4&amp;s=480" width="240" height="240" loading="lazy" alt="Portrait of Akhil Chandail">
+    </div>
+    <ul class="links">
+      <li><a href="https://www.linkedin.com/in/akhilchandail/">LinkedIn</a></li>
+      <li><a href="https://github.com/akhilchandail1">GitHub</a></li>
+      <li><a href="https://github.com/akhil091">Earlier GitHub</a></li>
+      <li><a href="https://peerlist.io/akhilchandail">Peerlist</a></li>
+      <li><a href="https://leetcode.com/u/akhil091/">LeetCode</a></li>
+      <li><a href="https://x.com/lifeatextremes">X</a></li>
+      <li><a href="https://topmate.io/akhil_chandail">Mentoring on Topmate</a></li>
+    </ul>
+    <p class="credit">Map data: Survey of India boundaries via DataMeet (CC BY 4.0), Census of India 2011, AWS Terrain Tiles. <a href="https://github.com/akhilchandail1/india-civ#data-sources">All sources</a></p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
