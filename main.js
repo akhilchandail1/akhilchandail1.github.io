@@ -32,3 +32,23 @@ const fromHash = () => {
 };
 window.addEventListener('hashchange', fromHash);
 fromHash();
+
+// Recommendations carousel: native swipe via scroll snap, plus previous/next.
+const track = document.querySelector('.recs__track');
+const nav = document.querySelector('.recs__nav');
+const count = nav.querySelector('.recs__count');
+const total = track.children.length;
+const current = () => Math.round(track.scrollLeft / track.clientWidth) || 0;
+
+nav.hidden = false;
+nav.addEventListener('click', (e) => {
+  const button = e.target.closest('[data-step]');
+  if (!button) return;
+  const next = (current() + Number(button.dataset.step) + total) % total;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  track.scrollTo({ left: next * track.clientWidth, behavior: still ? 'auto' : 'smooth' });
+});
+track.addEventListener('scroll', () => {
+  const text = `${current() + 1} / ${total}`;
+  if (count.textContent !== text) count.textContent = text;
+}, { passive: true });

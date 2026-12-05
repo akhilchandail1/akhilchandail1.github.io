@@ -25,7 +25,7 @@ h1 { font-size: clamp(2.5rem, 3vw + 1rem, 4.25rem); font-weight: 200; line-heigh
 .btn--line:hover { background: var(--color-paper-3); }
 .links { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-lg); list-style: none; margin: var(--space-2xl) 0 0; padding: var(--space-md) 0 0; border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); }
 .links a { display: inline-block; padding-block: var(--space-2xs); white-space: nowrap; }
-.links a:hover, .earlier a:hover, figcaption a:hover { color: var(--color-accent); }
+.links a:hover, .earlier a:hover { color: var(--color-accent); }
 
 /* tabs */
 .tabs { display: flex; gap: var(--space-2xs); margin-bottom: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
@@ -59,10 +59,24 @@ h1 { font-size: clamp(2.5rem, 3vw + 1rem, 4.25rem); font-weight: 200; line-heigh
 .jobs h3 { font-size: var(--text-lg); font-weight: 400; }
 .when { font-size: var(--text-sm); color: var(--color-muted); font-variant-numeric: tabular-nums; }
 .what { grid-column: 1 / -1; font-size: var(--text-sm); }
-.quote { margin: var(--space-lg) 0 0; }
+/* recommendations */
+.recs { margin-top: var(--space-lg); }
+.recs__head { font-size: var(--text-sm); font-weight: 400; color: var(--color-muted); margin-bottom: var(--space-xs); }
+.js .recs__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.js .recs__track::-webkit-scrollbar { display: none; }
+.quote { margin: 0; }
+.quote + .quote { margin-top: var(--space-lg); }
+.js .quote { flex: 0 0 100%; margin: 0; padding-right: var(--space-2xs); scroll-snap-align: start; }
 .quote blockquote { margin: 0; }
 .quote p { font-size: var(--text-lg); color: var(--color-ink); }
 .quote figcaption { margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
+.recs__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-top: var(--space-sm); font-size: var(--text-sm); }
+.recs__nav { display: flex; align-items: center; gap: var(--space-sm); }
+.recs__nav[hidden] { display: none; }
+.recs__nav button { width: 44px; height: 44px; border: 0; border-radius: var(--radius-pill); background: transparent; box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule-2); color: var(--color-ink); cursor: pointer; }
+.recs__nav button:hover { background: var(--color-paper-3); }
+.recs__count { color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.recs__bar a:hover { color: var(--color-accent); }
 
 /* skills */
 .rows { margin: 0; }
